@@ -1,19 +1,21 @@
-# Hello! 
+# Initializing creativity...
 
-## Computer Science Student
+Loading curiosity       ██████████ 100%
+Learning technology     ████████░░ In progress
+Building ideas          ███████░░░ In progress
+Exploring AI            ██████░░░░ In progress
 
-Interested in:
+### About me
+Computer Science student exploring the intersection of intelligence, creativity, and technology.
+
+### Interests
 - Artificial Intelligence
 - Machine Learning
 - Natural Language Processing
+- Intelligent Systems
 - Software Development
 
-## Technologies
-Python | C++ | Arduino | Git
+### Mission
+Building technology that makes ideas possible.
 
-## My Projects
-- NLP Text Classification
-- Arduino Smart Home
-- Machine Learning Projects
-
-Always learning and building.
+`Status: Always evolving.`
